@@ -1,0 +1,26 @@
+PC Optimizer CPU Sensors 1.0.1
+These components are provided in unmodified binary form. Their licenses apply
+to the respective components. Corresponding source code is available here.
+
+Mozilla Public License 2.0 (see MPL-2.0.txt)
+LibreHardwareMonitorLib 0.9.6
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+BlackSharp.Core 1.0.7
+https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0
+RAMSPDToolkit-NDD 1.4.2
+https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce
+DiskInfoToolkit 1.1.2
+https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea
+
+HidSharp 2.6.4 (see HidSharp.txt)
+https://www.nuget.org/packages/HidSharp/2.6.4
+
+Microsoft .NET (MIT)
+System.Buffers 4.6.1 and System.Numerics.Vectors 4.6.1
+https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483
+System.Memory 4.6.3 and System.Runtime.CompilerServices.Unsafe 6.1.2
+https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad
+
+Shared driver - PawnIO 2.2.0, installed by its original signed installer
+https://pawnio.eu/
+https://github.com/namazso/PawnIO.Setup/releases/tag/2.2.0
