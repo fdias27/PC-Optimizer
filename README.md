@@ -2,6 +2,12 @@
 
 Windows desktop app built with Python and PySide6. It provides system monitoring, a process table, a game library, startup management, network diagnostics and a disk cleanup review.
 
+![System Overview showing CPU, memory, GPU, and disk usage](assets/system-overview.png)
+
+## Disk cleanup
+
+![Cleaner showing cleanup categories and selected space before deletion](assets/cleaner.png)
+
 ## Run from source
 
 Use 64-bit Python on Windows. The current development environment uses Python 3.15.
